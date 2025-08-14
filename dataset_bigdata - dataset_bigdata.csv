@@ -1,0 +1,1001 @@
+fecha,id_cliente,producto,cantidad,precio_unitario,pais,metodo_pago,estado_transaccion
+2023-04-13,C00491,Teclado,2,222,España,Tarjeta Crédito,completada
+2023-12-15,C00259,Teclado,2,1400,Chile,Transferencia,cancelada
+2023-09-28,C00161,Cámara,1,1136,Colombia,Transferencia,completada
+2023-04-17,C00390,Cámara,2,1146,Colombia,Tarjeta Crédito,completada
+2023-03-13,C00178,Tablet,2,812,Chile,Tarjeta Crédito,completada
+2023-07-08,C00010,Auriculares,3,1448,Argentina,PayPal,completada
+2023-01-21,C00261,Mouse,2,682,España,Tarjeta Crédito,completada
+2023-04-13,C00407,Smartphone,1,836,España,Tarjeta Crédito,completada
+2023-05-02,C00138,Teclado,3,992,Colombia,Transferencia,fallida
+2023-08-03,C00172,Monitor,4,1061,Chile,Tarjeta Crédito,cancelada
+2023-11-27,C00386,Auriculares,3,447,España,Transferencia,completada
+2023-03-29,C00013,Monitor,1,1193,España,Tarjeta Crédito,completada
+2023-04-10,C00168,Tablet,3,983,Argentina,PayPal,completada
+2023-12-26,C00130,Tablet,3,725,México,Tarjeta Crédito,completada
+2023-06-01,C00084,Tablet,1,985,Colombia,Tarjeta Crédito,completada
+2023-05-11,C00321,Laptop,3,514,Colombia,Tarjeta Crédito,completada
+2023-05-30,C00319,Monitor,1,335,México,Transferencia,completada
+2023-11-05,C00101,Auriculares,1,314,España,PayPal,completada
+2023-09-15,C00329,Mouse,4,369,Argentina,Tarjeta Crédito,fallida
+2023-12-10,C00273,Auriculares,2,722,Argentina,Transferencia,completada
+2023-10-21,C00265,Cámara,2,1449,Colombia,PayPal,completada
+2023-07-11,C00459,Cámara,3,869,Argentina,Transferencia,completada
+2023-10-04,C00399,Teclado,3,138,México,Transferencia,completada
+2023-06-10,C00408,Mouse,4,1276,España,PayPal,completada
+2023-11-10,C00038,Cámara,4,870,México,Tarjeta Crédito,completada
+2023-01-22,C00419,Tablet,4,1050,Chile,Transferencia,completada
+2023-09-10,C00094,Auriculares,1,383,Colombia,Transferencia,completada
+2023-08-24,C00095,Monitor,4,271,Argentina,Tarjeta Crédito,completada
+2023-12-11,C00305,Tablet,4,90,Chile,Tarjeta Crédito,completada
+2023-02-18,C00069,Laptop,3,117,Argentina,PayPal,completada
+2023-02-28,C00318,Cámara,4,1037,España,PayPal,fallida
+2023-06-19,C00444,Tablet,1,563,España,PayPal,completada
+2023-07-07,C00236,Tablet,1,1200,España,Tarjeta Crédito,completada
+2023-09-28,C00434,Laptop,3,1328,Argentina,Transferencia,completada
+2023-07-09,C00334,Smartphone,4,744,Chile,Transferencia,completada
+2023-06-24,C00373,Auriculares,4,1089,España,PayPal,completada
+2023-02-20,C00376,Monitor,1,526,Chile,Tarjeta Crédito,completada
+2023-12-30,C00459,Teclado,4,1135,Argentina,Transferencia,completada
+2023-02-24,C00137,Smartphone,4,930,Chile,PayPal,cancelada
+2023-09-01,C00418,Cámara,4,481,Argentina,Transferencia,completada
+2023-11-16,C00076,Tablet,2,317,Argentina,Transferencia,completada
+2023-05-11,C00483,Mouse,3,1108,Colombia,Tarjeta Crédito,completada
+2023-11-03,C00035,Laptop,2,828,Argentina,Tarjeta Crédito,completada
+2023-05-15,C00001,Laptop,3,543,Argentina,Transferencia,completada
+2023-01-21,C00296,Mouse,1,710,México,PayPal,completada
+2023-11-25,C00320,Auriculares,4,1398,España,Tarjeta Crédito,completada
+2023-06-16,C00406,Smartphone,3,1377,Colombia,Transferencia,completada
+2023-10-01,C00060,Teclado,2,1349,Colombia,Tarjeta Crédito,completada
+2023-03-30,C00320,Auriculares,4,1062,Colombia,Tarjeta Crédito,completada
+2023-11-12,C00349,Mouse,1,1274,México,Tarjeta Crédito,completada
+2023-01-14,C00328,Tablet,3,1397,Argentina,Transferencia,completada
+2023-08-30,C00267,Mouse,3,1108,España,PayPal,fallida
+2023-09-22,C00361,Auriculares,3,1026,Chile,PayPal,completada
+2023-12-12,C00229,Monitor,4,531,Argentina,PayPal,completada
+2023-02-22,C00270,Laptop,2,777,México,Tarjeta Crédito,completada
+2023-12-06,C00316,Laptop,2,529,Argentina,Transferencia,completada
+2023-04-02,C00286,Cámara,3,1138,Argentina,Tarjeta Crédito,completada
+2023-09-21,C00291,Cámara,1,1081,México,PayPal,fallida
+2023-02-04,C00213,Mouse,1,1374,Colombia,PayPal,completada
+2023-07-25,C00165,Teclado,2,392,Colombia,Transferencia,completada
+2023-03-22,C00005,Tablet,1,1497,España,Tarjeta Crédito,completada
+2023-02-19,C00339,Monitor,2,381,España,PayPal,completada
+2023-12-26,C00379,Smartphone,3,487,Colombia,Transferencia,completada
+2023-01-02,C00078,Auriculares,2,223,Chile,Tarjeta Crédito,completada
+2023-02-23,C00410,Teclado,2,608,Argentina,Tarjeta Crédito,completada
+2023-04-16,C00062,Tablet,3,576,Chile,PayPal,completada
+2023-09-17,C00132,Cámara,1,708,Argentina,PayPal,completada
+2023-11-06,C00089,Mouse,2,75,Colombia,Tarjeta Crédito,completada
+2023-07-10,C00237,Auriculares,2,869,España,Tarjeta Crédito,completada
+2023-08-06,C00042,Cámara,3,654,España,PayPal,completada
+2023-02-13,C00089,Mouse,1,455,Chile,Tarjeta Crédito,completada
+2023-06-11,C00402,Auriculares,2,281,España,PayPal,completada
+2023-07-21,C00296,Smartphone,3,582,Colombia,Tarjeta Crédito,completada
+2023-09-27,C00328,Tablet,2,554,Chile,PayPal,completada
+2023-12-17,C00295,Auriculares,4,228,Argentina,Transferencia,completada
+2023-10-31,C00104,Monitor,3,181,España,PayPal,completada
+2023-09-28,C00014,Teclado,1,397,México,PayPal,completada
+2023-08-03,C00288,Laptop,1,589,España,Transferencia,cancelada
+2023-09-09,C00179,Monitor,1,821,Argentina,Tarjeta Crédito,completada
+2023-07-09,C00125,Monitor,1,1479,Chile,Transferencia,completada
+2023-10-23,C00422,Teclado,2,125,Argentina,PayPal,completada
+2023-08-01,C00353,Laptop,2,628,México,Tarjeta Crédito,completada
+2023-07-27,C00023,Monitor,1,903,Colombia,Transferencia,completada
+2023-08-25,C00063,Auriculares,1,243,España,Tarjeta Crédito,completada
+2023-12-04,C00143,Auriculares,1,1235,Chile,Tarjeta Crédito,completada
+2023-02-22,C00481,Auriculares,2,396,Colombia,Transferencia,completada
+2023-10-07,C00153,Laptop,1,1000,Argentina,Tarjeta Crédito,completada
+2023-08-05,C00145,Monitor,1,1434,Chile,Transferencia,completada
+2023-09-09,C00225,Mouse,4,1160,Colombia,PayPal,completada
+2023-07-07,C00495,Laptop,4,1335,Chile,Tarjeta Crédito,completada
+2023-02-10,C00450,Auriculares,1,263,México,PayPal,cancelada
+2023-06-06,C00462,Teclado,3,622,México,PayPal,completada
+2023-01-15,C00309,Monitor,1,829,España,Tarjeta Crédito,completada
+2023-10-28,C00104,Monitor,4,311,España,Transferencia,completada
+2023-03-06,C00104,Cámara,3,779,México,Tarjeta Crédito,completada
+2023-12-11,C00435,Cámara,3,332,Chile,PayPal,completada
+2023-11-23,C00039,Smartphone,1,1453,México,PayPal,completada
+2023-01-09,C00435,Mouse,4,411,España,Transferencia,completada
+2023-12-10,C00198,Mouse,4,490,México,Tarjeta Crédito,completada
+2023-05-09,C00134,Tablet,3,142,México,PayPal,completada
+2023-05-16,C00067,Mouse,1,802,Chile,PayPal,cancelada
+2023-03-04,C00391,Cámara,2,916,Colombia,PayPal,completada
+2023-05-19,C00179,Laptop,2,1497,España,Transferencia,completada
+2023-03-22,C00456,Mouse,4,191,Chile,PayPal,completada
+2023-06-12,C00042,Cámara,2,1364,México,PayPal,completada
+2023-10-16,C00448,Smartphone,4,798,México,Tarjeta Crédito,completada
+2023-09-18,C00015,Monitor,4,702,Colombia,Tarjeta Crédito,completada
+2023-08-19,C00111,Mouse,4,750,España,PayPal,completada
+2023-02-10,C00157,Smartphone,2,1047,España,PayPal,cancelada
+2023-01-28,C00289,Monitor,4,98,Argentina,Tarjeta Crédito,cancelada
+2023-05-15,C00478,Teclado,3,1375,España,Transferencia,cancelada
+2023-07-20,C00231,Teclado,1,930,Colombia,Transferencia,completada
+2023-11-24,C00411,Monitor,1,1263,Argentina,Transferencia,completada
+2023-09-25,C00420,Mouse,4,1209,Argentina,Transferencia,completada
+2023-02-02,C00157,Tablet,1,604,México,Transferencia,completada
+2023-02-17,C00038,Cámara,2,453,México,Transferencia,completada
+2023-03-03,C00441,Laptop,2,941,España,Transferencia,completada
+2023-08-04,C00097,Laptop,1,914,Argentina,Transferencia,completada
+2023-10-20,C00485,Auriculares,2,651,México,Tarjeta Crédito,completada
+2023-04-09,C00411,Monitor,1,390,Colombia,Transferencia,completada
+2023-06-21,C00439,Laptop,1,753,México,Transferencia,fallida
+2023-12-26,C00289,Mouse,1,367,México,Transferencia,completada
+2023-08-02,C00254,Tablet,4,667,Argentina,PayPal,completada
+2023-02-04,C00196,Monitor,1,1436,Argentina,Tarjeta Crédito,completada
+2023-08-15,C00086,Tablet,4,431,Chile,Tarjeta Crédito,completada
+2023-04-11,C00322,Mouse,1,282,Colombia,Tarjeta Crédito,fallida
+2023-05-11,C00010,Laptop,1,1417,Argentina,Transferencia,completada
+2023-09-14,C00005,Laptop,1,866,España,Transferencia,completada
+2023-01-05,C00123,Auriculares,2,602,Colombia,PayPal,completada
+2023-08-06,C00330,Laptop,4,905,Colombia,Tarjeta Crédito,fallida
+2023-09-12,C00353,Monitor,4,868,Argentina,Transferencia,completada
+2023-12-25,C00118,Mouse,1,232,Colombia,Tarjeta Crédito,cancelada
+2023-10-10,C00294,Teclado,1,1114,Argentina,PayPal,completada
+2023-07-26,C00397,Mouse,2,446,México,PayPal,completada
+2023-01-15,C00159,Monitor,2,828,Chile,PayPal,completada
+2023-12-12,C00303,Monitor,2,956,México,Tarjeta Crédito,cancelada
+2023-02-11,C00228,Auriculares,4,1406,Argentina,Transferencia,completada
+2023-06-28,C00365,Auriculares,4,176,Argentina,Transferencia,completada
+2023-03-04,C00216,Laptop,4,50,México,PayPal,completada
+2023-12-18,C00436,Smartphone,1,1241,España,Transferencia,completada
+2023-08-19,C00184,Mouse,4,68,España,PayPal,completada
+2023-08-29,C00015,Mouse,3,1405,España,Tarjeta Crédito,fallida
+2023-02-21,C00157,Smartphone,3,633,Argentina,PayPal,completada
+2023-04-06,C00136,Auriculares,2,505,Colombia,Tarjeta Crédito,completada
+2023-08-10,C00261,Laptop,4,1006,Argentina,PayPal,completada
+2023-08-19,C00157,Smartphone,3,1182,Colombia,Transferencia,completada
+2023-08-25,C00047,Laptop,2,1341,México,Transferencia,completada
+2023-05-23,C00324,Laptop,4,494,Chile,PayPal,completada
+2023-06-20,C00332,Laptop,1,1313,Colombia,Transferencia,completada
+2023-01-29,C00173,Cámara,3,1374,España,Transferencia,completada
+2023-02-05,C00130,Monitor,1,651,Argentina,Transferencia,completada
+2023-01-13,C00411,Laptop,4,152,México,Tarjeta Crédito,completada
+2023-06-09,C00095,Cámara,3,1037,España,Transferencia,completada
+2023-11-23,C00115,Auriculares,4,1323,México,Tarjeta Crédito,fallida
+2023-07-06,C00243,Smartphone,1,569,Chile,PayPal,cancelada
+2023-08-31,C00420,Monitor,3,1226,Argentina,Transferencia,cancelada
+2023-03-27,C00292,Teclado,1,908,Argentina,Transferencia,completada
+2023-10-11,C00282,Smartphone,4,223,Chile,Transferencia,completada
+2023-03-07,C00299,Monitor,4,1416,Argentina,PayPal,completada
+2023-06-19,C00283,Teclado,1,1054,Colombia,Tarjeta Crédito,completada
+2023-02-14,C00069,Smartphone,3,480,México,Tarjeta Crédito,completada
+2023-03-03,C00148,Monitor,1,776,España,Transferencia,completada
+2023-05-14,C00011,Smartphone,4,899,Chile,PayPal,completada
+2023-10-11,C00254,Smartphone,1,1397,Colombia,PayPal,completada
+2023-01-28,C00330,Teclado,4,1039,España,PayPal,fallida
+2023-04-18,C00360,Smartphone,1,688,España,PayPal,completada
+2023-02-13,C00038,Smartphone,3,469,Chile,PayPal,cancelada
+2023-12-06,C00134,Teclado,3,643,Colombia,Tarjeta Crédito,completada
+2023-10-13,C00200,Auriculares,1,534,España,Tarjeta Crédito,completada
+2023-11-27,C00023,Laptop,1,461,España,Tarjeta Crédito,completada
+2023-05-08,C00303,Mouse,3,985,Colombia,Transferencia,completada
+2023-12-14,C00346,Tablet,4,1157,Argentina,PayPal,fallida
+2023-08-19,C00302,Cámara,3,1186,España,Transferencia,cancelada
+2023-07-09,C00363,Tablet,4,381,México,PayPal,completada
+2023-08-13,C00396,Tablet,1,1451,Colombia,Tarjeta Crédito,completada
+2023-10-10,C00218,Monitor,1,704,España,Transferencia,fallida
+2023-05-01,C00141,Laptop,4,90,Chile,Tarjeta Crédito,completada
+2023-04-26,C00104,Monitor,1,1008,México,PayPal,cancelada
+2023-08-21,C00446,Laptop,4,154,España,PayPal,completada
+2023-09-16,C00210,Teclado,2,251,México,PayPal,completada
+2023-12-25,C00473,Teclado,3,499,México,Tarjeta Crédito,completada
+2023-07-17,C00481,Mouse,2,1339,Argentina,PayPal,completada
+2023-05-17,C00111,Laptop,4,959,México,Tarjeta Crédito,completada
+2023-11-14,C00104,Smartphone,3,259,Argentina,Transferencia,completada
+2023-06-14,C00316,Auriculares,4,612,Colombia,PayPal,completada
+2023-08-13,C00171,Mouse,3,1191,Argentina,PayPal,completada
+2023-11-03,C00460,Mouse,3,762,Chile,PayPal,completada
+2023-08-22,C00492,Smartphone,3,1450,España,Transferencia,completada
+2023-06-21,C00356,Auriculares,3,820,Colombia,PayPal,completada
+2023-06-01,C00496,Monitor,4,1157,Colombia,Tarjeta Crédito,completada
+2023-11-11,C00324,Auriculares,3,503,Chile,Tarjeta Crédito,completada
+2023-06-09,C00133,Monitor,3,716,Argentina,PayPal,fallida
+2023-04-06,C00376,Teclado,2,678,España,PayPal,cancelada
+2023-08-21,C00293,Tablet,1,436,Argentina,Transferencia,completada
+2023-06-29,C00328,Teclado,1,1423,México,Transferencia,completada
+2023-04-23,C00127,Teclado,2,345,Argentina,Transferencia,cancelada
+2023-11-14,C00106,Tablet,2,307,Colombia,PayPal,fallida
+2023-02-21,C00497,Auriculares,4,1154,España,Transferencia,completada
+2023-09-25,C00092,Mouse,4,317,Argentina,Transferencia,completada
+2023-10-22,C00287,Auriculares,4,468,España,Tarjeta Crédito,completada
+2023-04-23,C00378,Monitor,2,284,España,Transferencia,completada
+2023-04-11,C00393,Smartphone,2,1384,México,Tarjeta Crédito,completada
+2023-04-23,C00051,Monitor,3,1035,México,Tarjeta Crédito,completada
+2023-03-22,C00029,Smartphone,4,1430,Colombia,Transferencia,cancelada
+2023-07-06,C00462,Teclado,4,1286,Chile,Tarjeta Crédito,fallida
+2023-04-23,C00296,Tablet,4,623,España,PayPal,completada
+2023-01-02,C00297,Teclado,1,98,Chile,PayPal,completada
+2023-05-10,C00214,Laptop,3,1200,Colombia,Transferencia,completada
+2023-08-08,C00267,Auriculares,4,272,España,PayPal,cancelada
+2023-02-23,C00407,Smartphone,4,970,España,Tarjeta Crédito,completada
+2023-12-09,C00257,Monitor,4,1352,Chile,PayPal,completada
+2023-08-12,C00302,Tablet,1,1481,Argentina,Transferencia,completada
+2023-08-13,C00101,Smartphone,1,1367,México,Transferencia,completada
+2023-05-06,C00405,Monitor,2,326,Argentina,Tarjeta Crédito,completada
+2023-05-10,C00346,Auriculares,3,1180,Chile,Transferencia,completada
+2023-02-22,C00110,Teclado,2,469,México,PayPal,completada
+2023-06-21,C00420,Auriculares,3,660,Argentina,Transferencia,fallida
+2023-08-06,C00182,Cámara,1,424,México,Tarjeta Crédito,fallida
+2023-06-09,C00471,Laptop,4,122,España,Transferencia,fallida
+2023-07-17,C00313,Cámara,2,1103,Argentina,PayPal,completada
+2023-09-04,C00001,Tablet,4,1261,México,Tarjeta Crédito,completada
+2023-11-20,C00319,Smartphone,2,1437,México,PayPal,completada
+2023-07-22,C00438,Tablet,1,244,México,Tarjeta Crédito,fallida
+2023-07-03,C00055,Teclado,1,1229,Argentina,Transferencia,completada
+2023-05-03,C00371,Monitor,1,1245,Colombia,Tarjeta Crédito,completada
+2023-09-12,C00424,Auriculares,2,896,Argentina,Tarjeta Crédito,completada
+2023-10-21,C00399,Cámara,3,1114,Chile,Transferencia,completada
+2023-10-07,C00149,Mouse,2,1136,Argentina,PayPal,completada
+2023-11-21,C00431,Cámara,3,72,México,Transferencia,completada
+2023-04-08,C00457,Teclado,2,409,España,Tarjeta Crédito,completada
+2023-07-17,C00309,Cámara,2,1148,Argentina,Transferencia,completada
+2023-08-28,C00137,Teclado,1,609,Argentina,Tarjeta Crédito,cancelada
+2023-05-24,C00202,Mouse,4,721,México,Transferencia,completada
+2023-04-07,C00436,Tablet,4,1191,España,Transferencia,completada
+2023-07-20,C00313,Auriculares,3,1453,España,PayPal,completada
+2023-05-04,C00117,Smartphone,4,728,Chile,Tarjeta Crédito,cancelada
+2023-07-06,C00154,Monitor,2,1363,Argentina,PayPal,completada
+2023-11-22,C00425,Smartphone,2,489,España,Tarjeta Crédito,fallida
+2023-12-15,C00291,Tablet,1,982,España,Transferencia,completada
+2023-09-16,C00063,Monitor,1,56,Colombia,Tarjeta Crédito,fallida
+2023-05-28,C00244,Cámara,4,1269,Colombia,PayPal,fallida
+2023-09-09,C00025,Mouse,3,470,España,PayPal,completada
+2023-12-12,C00090,Mouse,4,882,Chile,PayPal,completada
+2023-05-27,C00075,Laptop,4,1266,España,Tarjeta Crédito,completada
+2023-05-28,C00294,Tablet,4,608,México,PayPal,completada
+2023-12-18,C00386,Tablet,4,1221,Argentina,PayPal,completada
+2023-07-18,C00391,Auriculares,2,1275,Chile,PayPal,completada
+2023-11-04,C00210,Smartphone,3,963,México,Transferencia,completada
+2023-05-08,C00475,Tablet,2,1492,Chile,Transferencia,completada
+2023-02-08,C00418,Tablet,3,1056,México,Tarjeta Crédito,completada
+2023-12-04,C00347,Cámara,1,175,Argentina,Tarjeta Crédito,completada
+2023-12-26,C00017,Cámara,4,444,Argentina,PayPal,completada
+2023-05-09,C00128,Monitor,2,866,Colombia,Transferencia,completada
+2023-09-24,C00427,Teclado,3,930,México,PayPal,completada
+2023-05-31,C00443,Teclado,1,625,Colombia,PayPal,completada
+2023-10-25,C00364,Laptop,1,374,México,Transferencia,cancelada
+2023-04-09,C00251,Teclado,4,1465,Colombia,Transferencia,completada
+2023-09-20,C00179,Auriculares,3,979,Argentina,Transferencia,completada
+2023-09-09,C00182,Laptop,2,1277,Chile,Tarjeta Crédito,completada
+2023-05-24,C00152,Monitor,4,882,Colombia,Tarjeta Crédito,cancelada
+2023-12-12,C00025,Cámara,2,1104,México,PayPal,cancelada
+2023-04-22,C00455,Teclado,1,1461,México,Tarjeta Crédito,cancelada
+2023-03-01,C00180,Smartphone,2,886,Argentina,Transferencia,completada
+2023-01-02,C00198,Cámara,2,975,México,Transferencia,completada
+2023-10-31,C00344,Mouse,4,1449,España,Tarjeta Crédito,completada
+2023-09-11,C00161,Auriculares,2,1417,Chile,PayPal,completada
+2023-05-20,C00177,Cámara,4,492,Colombia,PayPal,fallida
+2023-02-06,C00285,Auriculares,1,124,Chile,Tarjeta Crédito,completada
+2023-06-09,C00063,Auriculares,4,606,Argentina,PayPal,completada
+2023-01-09,C00491,Auriculares,4,1228,Colombia,PayPal,completada
+2023-08-21,C00150,Monitor,3,412,Colombia,PayPal,cancelada
+2023-04-09,C00154,Auriculares,2,497,España,Transferencia,completada
+2023-05-27,C00156,Auriculares,1,1307,Argentina,Transferencia,completada
+2023-10-31,C00370,Mouse,4,311,México,Tarjeta Crédito,completada
+2023-07-27,C00469,Smartphone,1,174,España,Transferencia,completada
+2023-05-11,C00049,Laptop,3,960,España,PayPal,completada
+2023-06-01,C00455,Tablet,2,294,Chile,Transferencia,cancelada
+2023-02-23,C00337,Mouse,4,591,Chile,Tarjeta Crédito,completada
+2023-04-30,C00084,Laptop,2,534,Chile,Transferencia,completada
+2023-06-10,C00361,Auriculares,3,171,España,PayPal,completada
+2023-04-26,C00177,Smartphone,3,174,México,PayPal,completada
+2023-03-16,C00148,Cámara,1,219,Colombia,Tarjeta Crédito,cancelada
+2023-04-23,C00118,Smartphone,4,173,Chile,Transferencia,completada
+2023-04-14,C00342,Mouse,1,1108,México,Transferencia,completada
+2023-12-06,C00476,Auriculares,3,1160,Argentina,Transferencia,cancelada
+2023-09-11,C00063,Smartphone,2,695,Chile,PayPal,completada
+2023-08-15,C00189,Teclado,1,835,Colombia,Tarjeta Crédito,completada
+2023-04-22,C00360,Smartphone,1,250,Argentina,Transferencia,completada
+2023-04-09,C00049,Auriculares,2,418,Argentina,PayPal,completada
+2023-06-02,C00327,Monitor,1,846,Colombia,PayPal,completada
+2023-12-15,C00257,Teclado,2,126,Chile,PayPal,completada
+2023-12-04,C00224,Smartphone,4,108,España,Transferencia,completada
+2023-07-13,C00141,Tablet,2,480,Colombia,Transferencia,completada
+2023-11-06,C00478,Tablet,4,687,Colombia,Transferencia,completada
+2023-06-12,C00215,Smartphone,2,158,Colombia,Transferencia,completada
+2023-07-27,C00435,Monitor,3,1057,Argentina,Transferencia,fallida
+2023-06-18,C00379,Cámara,3,1351,México,Transferencia,completada
+2023-06-10,C00440,Auriculares,4,117,España,Transferencia,completada
+2023-03-09,C00211,Tablet,4,1142,Chile,Transferencia,completada
+2023-10-16,C00318,Cámara,3,1238,Chile,Transferencia,completada
+2023-10-04,C00032,Smartphone,4,354,México,PayPal,completada
+2023-10-31,C00158,Mouse,2,723,Colombia,Transferencia,completada
+2023-05-15,C00285,Cámara,2,414,España,Tarjeta Crédito,completada
+2023-07-14,C00305,Teclado,3,870,Chile,PayPal,completada
+2023-05-08,C00429,Laptop,1,1452,Chile,Transferencia,completada
+2023-02-02,C00477,Tablet,2,392,Colombia,Tarjeta Crédito,cancelada
+2023-06-25,C00286,Smartphone,4,996,México,Transferencia,cancelada
+2023-01-22,C00144,Mouse,1,948,España,Tarjeta Crédito,completada
+2023-08-26,C00424,Auriculares,1,1427,México,Tarjeta Crédito,completada
+2023-06-07,C00019,Mouse,2,1489,México,Tarjeta Crédito,completada
+2023-02-07,C00018,Monitor,2,1182,España,Tarjeta Crédito,completada
+2023-08-18,C00257,Teclado,1,811,España,PayPal,completada
+2023-12-31,C00078,Smartphone,1,390,Chile,PayPal,cancelada
+2023-02-20,C00371,Auriculares,3,991,Chile,Tarjeta Crédito,completada
+2023-09-21,C00175,Monitor,4,432,España,Transferencia,completada
+2023-10-10,C00498,Monitor,3,1053,Argentina,Tarjeta Crédito,completada
+2023-01-27,C00194,Smartphone,2,349,Chile,PayPal,completada
+2023-08-14,C00476,Teclado,3,188,Argentina,Transferencia,cancelada
+2023-10-04,C00113,Cámara,3,408,España,PayPal,completada
+2023-10-13,C00114,Cámara,3,885,Chile,PayPal,cancelada
+2023-04-07,C00222,Monitor,3,1458,México,Transferencia,completada
+2023-10-11,C00166,Cámara,4,1353,España,Tarjeta Crédito,completada
+2023-11-13,C00435,Laptop,4,532,Colombia,Tarjeta Crédito,cancelada
+2023-10-31,C00319,Monitor,1,958,Argentina,Tarjeta Crédito,completada
+2023-05-27,C00132,Monitor,2,1184,España,Tarjeta Crédito,fallida
+2023-01-04,C00385,Auriculares,3,915,España,Transferencia,completada
+2023-02-04,C00264,Cámara,1,188,Chile,Transferencia,completada
+2023-07-11,C00413,Teclado,1,1045,Chile,Transferencia,fallida
+2023-02-18,C00055,Monitor,1,484,Chile,PayPal,completada
+2023-01-17,C00359,Mouse,4,558,Colombia,Transferencia,fallida
+2023-06-21,C00131,Teclado,3,322,Chile,Tarjeta Crédito,fallida
+2023-08-08,C00288,Laptop,3,1172,España,PayPal,completada
+2023-06-07,C00266,Auriculares,2,153,Chile,Tarjeta Crédito,completada
+2023-02-15,C00458,Smartphone,3,1287,México,Tarjeta Crédito,completada
+2023-01-06,C00467,Teclado,3,811,Chile,Transferencia,completada
+2023-04-09,C00366,Monitor,1,836,Colombia,Transferencia,completada
+2023-08-21,C00162,Laptop,2,214,México,Tarjeta Crédito,completada
+2023-02-06,C00380,Tablet,3,1048,España,Tarjeta Crédito,completada
+2023-10-07,C00481,Laptop,4,569,España,PayPal,completada
+2023-12-15,C00087,Laptop,3,1357,Argentina,Transferencia,fallida
+2023-10-29,C00055,Auriculares,1,566,México,PayPal,cancelada
+2023-06-30,C00476,Smartphone,4,706,Argentina,PayPal,completada
+2023-04-05,C00288,Tablet,1,662,México,PayPal,completada
+2023-04-09,C00178,Cámara,3,213,México,Tarjeta Crédito,cancelada
+2023-07-07,C00391,Cámara,4,113,Colombia,PayPal,completada
+2023-04-26,C00349,Teclado,2,1164,Argentina,PayPal,completada
+2023-07-10,C00008,Laptop,2,1190,Colombia,Tarjeta Crédito,fallida
+2023-09-10,C00321,Mouse,4,316,México,Transferencia,completada
+2023-06-10,C00313,Auriculares,4,1213,España,Transferencia,completada
+2023-09-13,C00247,Mouse,1,295,México,PayPal,cancelada
+2023-11-19,C00323,Auriculares,4,444,Colombia,Tarjeta Crédito,fallida
+2023-05-08,C00472,Cámara,1,525,Argentina,Transferencia,completada
+2023-01-18,C00471,Teclado,3,1026,Argentina,PayPal,completada
+2023-10-08,C00443,Teclado,1,1257,Colombia,PayPal,completada
+2023-08-11,C00255,Teclado,4,1093,Argentina,Tarjeta Crédito,completada
+2023-02-23,C00328,Tablet,4,607,Chile,PayPal,completada
+2023-02-27,C00054,Smartphone,3,1067,España,Transferencia,completada
+2023-11-19,C00249,Tablet,4,932,España,Tarjeta Crédito,cancelada
+2023-12-26,C00239,Monitor,4,196,España,Transferencia,completada
+2023-06-23,C00229,Monitor,2,715,Argentina,Transferencia,completada
+2023-10-07,C00067,Mouse,2,1377,Argentina,Transferencia,completada
+2023-04-24,C00051,Smartphone,3,669,México,PayPal,completada
+2023-10-15,C00097,Cámara,1,869,México,PayPal,completada
+2023-12-08,C00092,Smartphone,2,913,España,Transferencia,completada
+2023-05-31,C00495,Auriculares,1,631,Chile,Transferencia,completada
+2023-05-07,C00264,Monitor,4,1072,México,Tarjeta Crédito,completada
+2023-06-04,C00418,Laptop,2,744,México,Tarjeta Crédito,completada
+2023-09-30,C00291,Laptop,3,1301,Argentina,PayPal,cancelada
+2023-04-14,C00096,Cámara,3,1175,Chile,PayPal,completada
+2023-10-26,C00088,Auriculares,3,1490,España,Tarjeta Crédito,completada
+2023-09-03,C00078,Mouse,2,1289,México,Transferencia,cancelada
+2023-06-25,C00288,Tablet,1,456,Chile,PayPal,fallida
+2023-02-08,C00120,Auriculares,4,448,Chile,Transferencia,completada
+2023-06-19,C00302,Laptop,1,764,España,Tarjeta Crédito,completada
+2023-09-04,C00491,Laptop,1,753,Chile,PayPal,cancelada
+2023-01-26,C00400,Mouse,4,810,Chile,PayPal,fallida
+2023-12-21,C00452,Monitor,4,548,Chile,Tarjeta Crédito,completada
+2023-11-02,C00165,Auriculares,2,1023,México,PayPal,completada
+2023-01-13,C00182,Auriculares,2,131,España,Tarjeta Crédito,completada
+2023-11-12,C00469,Laptop,2,653,Chile,PayPal,completada
+2023-11-09,C00398,Tablet,2,821,Chile,Tarjeta Crédito,completada
+2023-02-05,C00223,Cámara,2,952,México,PayPal,completada
+2023-06-22,C00311,Teclado,4,414,España,Transferencia,cancelada
+2023-01-20,C00432,Cámara,1,212,Argentina,Transferencia,completada
+2023-11-17,C00466,Auriculares,2,1121,México,Transferencia,completada
+2023-09-21,C00007,Cámara,2,560,España,PayPal,completada
+2023-05-22,C00330,Laptop,1,1402,Chile,PayPal,completada
+2023-05-23,C00263,Laptop,2,165,España,Transferencia,completada
+2023-04-02,C00161,Mouse,1,990,España,Transferencia,completada
+2023-12-20,C00151,Auriculares,1,386,España,Tarjeta Crédito,completada
+2023-11-18,C00085,Mouse,4,930,Argentina,Tarjeta Crédito,completada
+2023-10-15,C00147,Auriculares,3,786,España,Tarjeta Crédito,fallida
+2023-08-03,C00112,Teclado,4,889,Argentina,Transferencia,completada
+2023-12-08,C00381,Teclado,3,196,Chile,Transferencia,completada
+2023-02-20,C00403,Monitor,3,1396,Argentina,Transferencia,fallida
+2023-06-02,C00036,Auriculares,3,492,Chile,Tarjeta Crédito,completada
+2023-07-05,C00285,Tablet,2,886,Chile,PayPal,completada
+2023-03-04,C00188,Cámara,4,1086,Argentina,Transferencia,cancelada
+2023-07-09,C00082,Auriculares,3,992,México,PayPal,completada
+2023-05-05,C00002,Smartphone,1,336,Colombia,PayPal,completada
+2023-05-30,C00385,Monitor,2,769,España,PayPal,completada
+2023-11-10,C00303,Smartphone,4,1187,Colombia,Tarjeta Crédito,cancelada
+2023-02-27,C00197,Laptop,3,529,España,PayPal,completada
+2023-12-08,C00404,Teclado,1,71,España,Transferencia,completada
+2023-11-01,C00011,Cámara,4,1422,Chile,Tarjeta Crédito,completada
+2023-06-29,C00234,Auriculares,4,732,España,Transferencia,completada
+2023-06-19,C00386,Smartphone,2,955,España,Transferencia,completada
+2023-11-22,C00195,Cámara,4,369,Argentina,Tarjeta Crédito,completada
+2023-09-28,C00471,Laptop,2,175,Colombia,Transferencia,completada
+2023-02-23,C00119,Teclado,3,326,Argentina,Transferencia,completada
+2023-04-11,C00396,Tablet,2,1277,España,Tarjeta Crédito,completada
+2023-09-21,C00020,Monitor,1,243,Chile,Transferencia,completada
+2023-02-22,C00261,Cámara,2,745,Argentina,PayPal,cancelada
+2023-03-01,C00293,Cámara,1,1359,Argentina,Transferencia,completada
+2023-04-18,C00422,Tablet,2,106,México,PayPal,fallida
+2023-01-05,C00256,Cámara,4,1376,España,Transferencia,cancelada
+2023-04-13,C00222,Laptop,3,1236,Chile,Tarjeta Crédito,completada
+2023-07-15,C00393,Laptop,1,68,Argentina,Tarjeta Crédito,completada
+2023-09-19,C00226,Tablet,2,1443,Argentina,Transferencia,fallida
+2023-12-31,C00053,Monitor,2,313,Chile,Tarjeta Crédito,completada
+2023-12-16,C00428,Auriculares,2,843,España,Transferencia,cancelada
+2023-02-16,C00355,Smartphone,4,162,México,Tarjeta Crédito,completada
+2023-12-21,C00342,Auriculares,4,1400,Argentina,PayPal,completada
+2023-11-07,C00364,Cámara,1,591,México,Transferencia,completada
+2023-11-04,C00280,Smartphone,1,696,Colombia,PayPal,completada
+2023-05-24,C00081,Mouse,4,628,España,PayPal,fallida
+2023-09-26,C00202,Tablet,1,1138,Colombia,Transferencia,completada
+2023-05-04,C00158,Tablet,3,1365,Colombia,PayPal,completada
+2023-04-16,C00120,Monitor,3,74,Colombia,Transferencia,fallida
+2023-06-07,C00059,Smartphone,4,50,España,PayPal,completada
+2023-05-27,C00494,Laptop,1,960,España,Transferencia,completada
+2023-05-25,C00215,Smartphone,2,190,Chile,Transferencia,completada
+2023-04-30,C00128,Cámara,3,697,México,Tarjeta Crédito,completada
+2023-11-15,C00224,Laptop,4,237,México,Transferencia,completada
+2023-10-02,C00209,Teclado,1,1201,Chile,Transferencia,completada
+2023-04-02,C00370,Teclado,4,250,Chile,PayPal,completada
+2023-02-27,C00115,Mouse,2,1200,Colombia,Transferencia,completada
+2023-12-12,C00209,Teclado,3,306,Chile,Tarjeta Crédito,completada
+2023-08-17,C00014,Tablet,4,596,Argentina,PayPal,completada
+2023-04-27,C00009,Smartphone,4,243,México,PayPal,completada
+2023-11-14,C00040,Teclado,4,752,Chile,Tarjeta Crédito,completada
+2023-10-06,C00450,Auriculares,2,1177,Argentina,PayPal,completada
+2023-05-07,C00237,Monitor,4,1338,Argentina,PayPal,completada
+2023-05-09,C00281,Auriculares,2,851,Argentina,PayPal,cancelada
+2023-02-27,C00359,Teclado,2,991,Argentina,PayPal,completada
+2023-05-02,C00201,Mouse,2,1457,Colombia,Tarjeta Crédito,completada
+2023-01-01,C00246,Monitor,3,1333,Argentina,Tarjeta Crédito,completada
+2023-08-27,C00278,Cámara,3,463,Colombia,PayPal,completada
+2023-10-17,C00235,Auriculares,4,1431,Colombia,PayPal,completada
+2023-04-06,C00494,Mouse,4,1148,Argentina,Tarjeta Crédito,completada
+2023-05-06,C00004,Smartphone,3,1428,México,Tarjeta Crédito,completada
+2023-04-28,C00154,Smartphone,1,959,Argentina,Tarjeta Crédito,completada
+2023-02-17,C00442,Auriculares,3,237,Argentina,PayPal,cancelada
+2023-03-30,C00029,Teclado,2,1363,Argentina,PayPal,completada
+2023-08-25,C00109,Mouse,3,94,México,Transferencia,completada
+2023-09-29,C00098,Smartphone,2,132,España,Tarjeta Crédito,cancelada
+2023-07-08,C00215,Cámara,4,1196,España,PayPal,completada
+2023-07-11,C00293,Laptop,1,407,Colombia,Tarjeta Crédito,completada
+2023-03-10,C00075,Teclado,4,1139,Colombia,PayPal,completada
+2023-10-05,C00326,Mouse,2,985,México,Tarjeta Crédito,completada
+2023-12-15,C00146,Cámara,2,424,Chile,PayPal,completada
+2023-09-04,C00128,Mouse,2,211,España,Transferencia,completada
+2023-03-17,C00341,Monitor,1,1453,Colombia,Transferencia,completada
+2023-06-03,C00042,Cámara,3,1431,España,Tarjeta Crédito,completada
+2023-05-24,C00356,Teclado,4,1261,México,PayPal,completada
+2023-03-27,C00041,Monitor,4,371,México,PayPal,cancelada
+2023-07-04,C00422,Teclado,3,499,Chile,Tarjeta Crédito,completada
+2023-10-12,C00034,Smartphone,4,1086,Chile,PayPal,completada
+2023-08-08,C00017,Laptop,1,233,México,Tarjeta Crédito,completada
+2023-03-10,C00165,Teclado,4,160,Colombia,PayPal,completada
+2023-02-16,C00153,Teclado,2,557,España,Tarjeta Crédito,cancelada
+2023-04-04,C00486,Smartphone,3,1363,Argentina,PayPal,completada
+2023-08-26,C00378,Tablet,1,344,Chile,Tarjeta Crédito,completada
+2023-07-23,C00076,Smartphone,3,953,Argentina,PayPal,completada
+2023-08-06,C00087,Monitor,1,1288,Colombia,Transferencia,completada
+2023-12-07,C00117,Smartphone,2,1023,Chile,PayPal,completada
+2023-02-08,C00362,Smartphone,3,681,Argentina,Tarjeta Crédito,completada
+2023-04-10,C00342,Laptop,4,1100,Colombia,Transferencia,completada
+2023-10-16,C00469,Smartphone,1,782,España,PayPal,completada
+2023-09-11,C00027,Mouse,3,1304,Colombia,Transferencia,completada
+2023-08-10,C00313,Teclado,4,370,Chile,PayPal,cancelada
+2023-12-23,C00287,Mouse,3,962,México,Transferencia,completada
+2023-01-23,C00134,Laptop,3,1306,España,Tarjeta Crédito,completada
+2023-09-07,C00219,Auriculares,3,486,Argentina,PayPal,completada
+2023-01-10,C00168,Tablet,1,830,Chile,PayPal,completada
+2023-09-03,C00098,Mouse,4,1476,México,Tarjeta Crédito,completada
+2023-11-21,C00268,Laptop,2,1126,Colombia,Transferencia,cancelada
+2023-04-10,C00237,Monitor,1,1386,México,Tarjeta Crédito,completada
+2023-10-17,C00309,Auriculares,1,1354,Chile,Tarjeta Crédito,fallida
+2023-06-29,C00455,Laptop,1,775,Chile,Transferencia,completada
+2023-08-11,C00394,Laptop,2,80,México,Tarjeta Crédito,completada
+2023-09-07,C00173,Tablet,4,386,Colombia,PayPal,completada
+2023-05-27,C00401,Teclado,4,232,México,PayPal,completada
+2023-04-06,C00410,Mouse,4,1096,Chile,PayPal,completada
+2023-09-14,C00469,Monitor,3,593,Chile,Tarjeta Crédito,completada
+2023-11-21,C00476,Cámara,3,1147,Argentina,PayPal,cancelada
+2023-01-04,C00190,Mouse,3,1083,Argentina,PayPal,fallida
+2023-01-16,C00122,Cámara,2,709,España,PayPal,completada
+2023-10-07,C00046,Laptop,3,209,Chile,PayPal,completada
+2023-12-02,C00064,Smartphone,2,1087,Argentina,PayPal,completada
+2023-09-04,C00130,Monitor,4,1251,México,PayPal,completada
+2023-09-15,C00310,Auriculares,3,461,Colombia,Tarjeta Crédito,completada
+2023-06-09,C00363,Smartphone,3,1061,México,PayPal,completada
+2023-12-06,C00193,Smartphone,1,102,Colombia,PayPal,completada
+2023-06-01,C00307,Mouse,2,457,Argentina,Transferencia,completada
+2023-06-27,C00181,Monitor,4,896,España,Tarjeta Crédito,completada
+2023-06-12,C00292,Teclado,1,1095,México,Tarjeta Crédito,completada
+2023-02-02,C00371,Laptop,1,1103,México,Tarjeta Crédito,completada
+2023-06-28,C00282,Laptop,4,752,México,Tarjeta Crédito,completada
+2023-04-11,C00029,Laptop,1,309,Colombia,PayPal,completada
+2023-09-25,C00149,Laptop,2,1278,Argentina,PayPal,completada
+2023-11-19,C00267,Mouse,2,1132,México,Transferencia,completada
+2023-03-06,C00296,Cámara,3,825,México,Transferencia,completada
+2023-06-17,C00011,Laptop,1,1085,España,Tarjeta Crédito,completada
+2023-11-26,C00164,Cámara,3,1363,España,Transferencia,completada
+2023-02-12,C00113,Cámara,1,899,Argentina,Transferencia,completada
+2023-02-13,C00187,Teclado,2,403,Argentina,Tarjeta Crédito,completada
+2023-10-12,C00295,Laptop,2,1148,Chile,Tarjeta Crédito,completada
+2023-01-12,C00232,Tablet,2,922,España,Transferencia,completada
+2023-04-05,C00227,Auriculares,1,1040,Chile,PayPal,completada
+2023-10-29,C00310,Smartphone,2,1314,Colombia,Transferencia,completada
+2023-09-10,C00098,Cámara,1,1067,Chile,Transferencia,completada
+2023-08-30,C00055,Monitor,3,1227,México,PayPal,cancelada
+2023-02-04,C00111,Monitor,1,1169,Chile,PayPal,completada
+2023-08-03,C00152,Auriculares,3,343,Argentina,Tarjeta Crédito,fallida
+2023-12-03,C00246,Monitor,1,258,Colombia,Tarjeta Crédito,completada
+2023-03-31,C00406,Tablet,3,1416,México,Transferencia,completada
+2023-09-21,C00069,Monitor,2,1161,Chile,PayPal,completada
+2023-04-03,C00312,Smartphone,3,867,Colombia,Tarjeta Crédito,completada
+2023-03-31,C00289,Smartphone,2,439,Colombia,Transferencia,completada
+2023-04-25,C00250,Cámara,2,374,México,PayPal,completada
+2023-04-15,C00036,Laptop,3,989,Chile,Transferencia,completada
+2023-07-15,C00239,Teclado,1,938,Colombia,Tarjeta Crédito,completada
+2023-11-10,C00148,Tablet,1,1230,Colombia,Tarjeta Crédito,completada
+2023-04-24,C00467,Cámara,4,717,España,PayPal,completada
+2023-03-16,C00227,Tablet,1,682,Colombia,Transferencia,completada
+2023-08-05,C00244,Laptop,4,626,España,PayPal,completada
+2023-10-04,C00491,Mouse,1,186,Chile,Tarjeta Crédito,completada
+2023-09-06,C00337,Monitor,1,477,Chile,Tarjeta Crédito,cancelada
+2023-06-13,C00446,Monitor,2,661,Chile,Transferencia,fallida
+2023-12-23,C00365,Teclado,4,960,Argentina,Transferencia,completada
+2023-07-11,C00491,Laptop,1,868,Chile,Transferencia,completada
+2023-08-15,C00482,Cámara,4,190,Colombia,PayPal,cancelada
+2023-06-26,C00201,Teclado,2,1156,México,Transferencia,completada
+2023-04-09,C00154,Laptop,2,226,España,Transferencia,completada
+2023-02-05,C00450,Auriculares,4,247,Argentina,Tarjeta Crédito,fallida
+2023-04-06,C00073,Smartphone,2,673,Chile,Tarjeta Crédito,completada
+2023-06-01,C00201,Teclado,3,740,Chile,Transferencia,completada
+2023-05-31,C00296,Teclado,3,1494,México,Transferencia,completada
+2023-07-09,C00017,Cámara,2,450,México,Tarjeta Crédito,completada
+2023-08-12,C00129,Tablet,3,520,Argentina,Transferencia,cancelada
+2023-02-06,C00217,Auriculares,1,267,España,PayPal,completada
+2023-09-25,C00061,Cámara,4,978,Chile,PayPal,completada
+2023-07-02,C00427,Laptop,1,681,Argentina,PayPal,completada
+2023-01-13,C00104,Laptop,4,1000,Colombia,Transferencia,completada
+2023-10-06,C00042,Laptop,2,955,Colombia,Tarjeta Crédito,completada
+2023-08-05,C00025,Mouse,1,224,Argentina,Transferencia,completada
+2023-12-21,C00039,Laptop,2,72,Chile,Transferencia,cancelada
+2023-12-27,C00291,Tablet,2,284,Argentina,Tarjeta Crédito,completada
+2023-10-13,C00131,Auriculares,4,1086,Chile,Tarjeta Crédito,completada
+2023-09-30,C00498,Monitor,4,1174,México,Tarjeta Crédito,completada
+2023-03-03,C00229,Smartphone,4,978,Argentina,PayPal,completada
+2023-03-25,C00108,Tablet,1,572,Chile,Transferencia,cancelada
+2023-08-05,C00172,Tablet,3,480,Argentina,Tarjeta Crédito,completada
+2023-12-08,C00435,Mouse,4,842,Argentina,Transferencia,completada
+2023-07-06,C00478,Monitor,4,582,Chile,PayPal,completada
+2023-01-19,C00102,Monitor,1,1028,Chile,PayPal,completada
+2023-06-26,C00354,Smartphone,4,1366,España,Tarjeta Crédito,completada
+2023-04-10,C00012,Smartphone,1,859,Argentina,Tarjeta Crédito,completada
+2023-08-21,C00275,Monitor,2,962,Colombia,Transferencia,completada
+2023-03-17,C00101,Laptop,4,1174,Argentina,Tarjeta Crédito,cancelada
+2023-09-22,C00044,Tablet,4,1377,Argentina,Transferencia,completada
+2023-10-11,C00443,Cámara,2,920,Chile,Tarjeta Crédito,fallida
+2023-07-25,C00305,Smartphone,2,589,Argentina,Transferencia,completada
+2023-08-11,C00445,Mouse,2,1073,Argentina,Transferencia,completada
+2023-02-21,C00017,Mouse,4,1428,Colombia,Transferencia,completada
+2023-12-05,C00330,Smartphone,3,1376,Chile,Transferencia,completada
+2023-05-24,C00057,Monitor,3,276,Argentina,PayPal,completada
+2023-03-10,C00311,Auriculares,3,1309,México,Transferencia,completada
+2023-04-09,C00497,Cámara,4,922,España,Tarjeta Crédito,completada
+2023-01-25,C00303,Cámara,2,941,Colombia,PayPal,cancelada
+2023-02-22,C00012,Smartphone,4,1086,Argentina,PayPal,completada
+2023-05-31,C00318,Laptop,2,259,México,Transferencia,completada
+2023-05-24,C00080,Auriculares,4,790,Argentina,PayPal,cancelada
+2023-02-26,C00216,Cámara,4,446,Argentina,Transferencia,completada
+2023-02-08,C00339,Smartphone,2,1173,Chile,Tarjeta Crédito,completada
+2023-04-19,C00264,Mouse,3,80,Chile,Transferencia,completada
+2023-06-30,C00479,Cámara,2,947,Chile,PayPal,completada
+2023-02-11,C00149,Teclado,1,698,México,Tarjeta Crédito,completada
+2023-07-05,C00081,Auriculares,1,378,Argentina,Transferencia,cancelada
+2023-08-11,C00215,Auriculares,2,1239,España,Tarjeta Crédito,completada
+2023-05-02,C00485,Teclado,4,1001,Colombia,Tarjeta Crédito,completada
+2023-05-13,C00374,Tablet,1,1173,Chile,PayPal,completada
+2023-06-12,C00464,Mouse,1,670,Chile,Tarjeta Crédito,completada
+2023-08-03,C00198,Teclado,4,1246,Argentina,PayPal,completada
+2023-08-09,C00200,Monitor,4,211,Argentina,Tarjeta Crédito,completada
+2023-08-23,C00025,Monitor,3,825,México,Transferencia,completada
+2023-11-27,C00466,Smartphone,4,1336,México,Tarjeta Crédito,completada
+2023-05-26,C00089,Auriculares,2,323,Chile,Transferencia,completada
+2023-08-27,C00268,Tablet,2,1076,Argentina,Transferencia,completada
+2023-03-17,C00143,Tablet,3,1101,España,Tarjeta Crédito,completada
+2023-01-09,C00059,Cámara,1,375,Colombia,Transferencia,completada
+2023-03-15,C00410,Cámara,1,989,Argentina,Tarjeta Crédito,completada
+2023-09-10,C00489,Teclado,4,1222,Argentina,Tarjeta Crédito,cancelada
+2023-08-18,C00365,Tablet,2,589,México,Transferencia,completada
+2023-01-07,C00026,Teclado,1,537,Colombia,Transferencia,completada
+2023-06-23,C00047,Mouse,3,871,Chile,PayPal,completada
+2023-05-21,C00288,Teclado,3,1138,Argentina,Transferencia,completada
+2023-06-17,C00266,Cámara,2,405,Chile,PayPal,cancelada
+2023-06-19,C00016,Auriculares,3,1325,Argentina,Transferencia,completada
+2023-10-10,C00199,Teclado,3,284,Chile,Tarjeta Crédito,cancelada
+2023-05-02,C00401,Laptop,2,276,Colombia,Transferencia,completada
+2023-07-13,C00407,Auriculares,4,1386,México,Tarjeta Crédito,completada
+2023-01-05,C00282,Tablet,4,98,Colombia,Tarjeta Crédito,cancelada
+2023-01-29,C00469,Tablet,3,167,España,Tarjeta Crédito,completada
+2023-06-14,C00086,Teclado,4,103,México,PayPal,completada
+2023-12-05,C00250,Auriculares,4,614,Colombia,Transferencia,completada
+2023-05-16,C00391,Cámara,3,1117,España,Tarjeta Crédito,cancelada
+2023-12-31,C00270,Cámara,4,102,Argentina,Tarjeta Crédito,cancelada
+2023-11-17,C00335,Monitor,3,607,Argentina,PayPal,completada
+2023-12-08,C00117,Tablet,1,1175,Chile,Transferencia,cancelada
+2023-05-25,C00007,Smartphone,2,917,México,Transferencia,completada
+2023-11-23,C00137,Monitor,2,447,Argentina,PayPal,completada
+2023-08-05,C00371,Cámara,4,1211,México,PayPal,completada
+2023-10-28,C00176,Auriculares,4,724,Argentina,Transferencia,completada
+2023-05-12,C00328,Mouse,4,436,Chile,PayPal,completada
+2023-10-19,C00498,Cámara,2,160,Colombia,Transferencia,completada
+2023-03-11,C00315,Auriculares,1,663,Chile,Transferencia,completada
+2023-09-09,C00215,Monitor,1,66,España,Tarjeta Crédito,completada
+2023-10-02,C00477,Tablet,2,1255,Argentina,Tarjeta Crédito,completada
+2023-12-30,C00082,Cámara,1,933,España,Transferencia,completada
+2023-07-01,C00223,Teclado,2,590,España,Transferencia,completada
+2023-06-16,C00478,Auriculares,1,220,México,Transferencia,completada
+2023-04-01,C00372,Tablet,3,458,Argentina,Transferencia,completada
+2023-07-21,C00423,Mouse,3,789,España,Transferencia,completada
+2023-12-12,C00483,Mouse,2,1451,Colombia,Transferencia,cancelada
+2023-01-19,C00402,Smartphone,1,1261,España,PayPal,completada
+2023-02-08,C00443,Auriculares,4,907,Colombia,Transferencia,completada
+2023-05-06,C00490,Monitor,1,279,México,PayPal,cancelada
+2023-06-22,C00103,Smartphone,3,168,España,PayPal,completada
+2023-05-21,C00273,Smartphone,3,1229,Chile,Transferencia,fallida
+2023-08-30,C00014,Laptop,1,833,México,Transferencia,completada
+2023-08-08,C00159,Cámara,1,514,Colombia,PayPal,completada
+2023-05-06,C00152,Auriculares,4,153,México,PayPal,completada
+2023-02-27,C00483,Smartphone,4,747,España,Transferencia,completada
+2023-05-28,C00108,Laptop,1,224,Argentina,Transferencia,completada
+2023-11-13,C00188,Monitor,1,794,Argentina,PayPal,completada
+2023-12-27,C00301,Tablet,1,1494,Colombia,PayPal,completada
+2023-01-01,C00098,Teclado,1,1207,Colombia,PayPal,fallida
+2023-12-14,C00131,Teclado,2,1464,Argentina,Tarjeta Crédito,completada
+2023-07-09,C00293,Auriculares,1,714,Colombia,PayPal,completada
+2023-07-10,C00171,Smartphone,4,82,México,Tarjeta Crédito,completada
+2023-11-08,C00424,Teclado,3,104,Chile,Transferencia,completada
+2023-04-27,C00474,Cámara,2,568,Chile,Transferencia,cancelada
+2023-05-14,C00183,Teclado,1,805,México,PayPal,completada
+2023-02-27,C00471,Teclado,3,61,Chile,Transferencia,completada
+2023-02-13,C00364,Teclado,2,769,España,Transferencia,completada
+2023-06-22,C00039,Mouse,3,604,México,Transferencia,completada
+2023-06-09,C00015,Laptop,1,422,Colombia,Transferencia,cancelada
+2023-06-22,C00376,Smartphone,1,533,México,Tarjeta Crédito,completada
+2023-11-13,C00497,Cámara,4,1022,Argentina,Tarjeta Crédito,completada
+2023-10-30,C00004,Smartphone,1,1301,Colombia,PayPal,fallida
+2023-05-29,C00349,Mouse,1,672,Argentina,PayPal,cancelada
+2023-03-21,C00470,Auriculares,2,356,Colombia,PayPal,completada
+2023-08-01,C00409,Auriculares,4,506,Chile,Transferencia,completada
+2023-07-22,C00397,Auriculares,2,209,México,Transferencia,completada
+2023-09-09,C00210,Monitor,3,380,España,Tarjeta Crédito,completada
+2023-08-17,C00161,Teclado,1,825,Colombia,Tarjeta Crédito,cancelada
+2023-06-13,C00016,Monitor,3,274,Colombia,PayPal,completada
+2023-08-15,C00493,Laptop,2,1032,Argentina,Tarjeta Crédito,completada
+2023-05-27,C00426,Auriculares,1,778,Chile,Tarjeta Crédito,completada
+2023-01-20,C00108,Mouse,1,1118,Argentina,Tarjeta Crédito,completada
+2023-02-16,C00382,Cámara,2,1287,Argentina,Tarjeta Crédito,completada
+2023-08-21,C00450,Smartphone,2,1132,Chile,Tarjeta Crédito,completada
+2023-11-01,C00311,Teclado,2,693,España,PayPal,completada
+2023-01-14,C00227,Tablet,2,665,Argentina,PayPal,completada
+2023-05-23,C00170,Cámara,2,244,Argentina,Tarjeta Crédito,completada
+2023-01-01,C00034,Teclado,1,538,Colombia,PayPal,completada
+2023-02-23,C00414,Monitor,2,206,Chile,Transferencia,completada
+2023-09-16,C00251,Monitor,1,659,México,Tarjeta Crédito,completada
+2023-05-24,C00247,Cámara,1,1299,España,Transferencia,completada
+2023-01-12,C00269,Monitor,2,461,España,PayPal,completada
+2023-11-26,C00141,Auriculares,2,1278,Chile,PayPal,completada
+2023-08-12,C00274,Laptop,4,1152,Colombia,Transferencia,completada
+2023-09-29,C00416,Smartphone,1,1197,Colombia,PayPal,completada
+2023-12-24,C00096,Laptop,2,520,Chile,Tarjeta Crédito,fallida
+2023-06-05,C00227,Teclado,2,1291,Colombia,Transferencia,completada
+2023-01-08,C00379,Smartphone,2,565,España,Tarjeta Crédito,completada
+2023-05-02,C00039,Mouse,4,1177,España,Transferencia,cancelada
+2023-12-14,C00302,Smartphone,4,442,México,PayPal,completada
+2023-06-13,C00029,Laptop,3,680,Chile,Transferencia,completada
+2023-03-31,C00446,Cámara,1,657,Argentina,Transferencia,completada
+2023-05-16,C00497,Smartphone,3,1029,Argentina,Tarjeta Crédito,cancelada
+2023-07-05,C00477,Mouse,2,483,México,PayPal,completada
+2023-11-12,C00318,Mouse,4,1404,México,Tarjeta Crédito,completada
+2023-06-27,C00245,Mouse,4,1216,Colombia,PayPal,completada
+2023-01-28,C00236,Laptop,3,589,México,Tarjeta Crédito,cancelada
+2023-08-08,C00185,Smartphone,4,327,México,Transferencia,completada
+2023-12-23,C00272,Tablet,2,282,Argentina,Tarjeta Crédito,completada
+2023-02-10,C00440,Cámara,4,1163,Colombia,PayPal,completada
+2023-08-16,C00236,Auriculares,3,1272,México,PayPal,completada
+2023-07-11,C00239,Smartphone,2,411,México,Transferencia,completada
+2023-05-25,C00377,Mouse,3,75,Colombia,PayPal,completada
+2023-07-20,C00266,Tablet,4,1098,Chile,Tarjeta Crédito,cancelada
+2023-07-31,C00414,Auriculares,3,1467,Colombia,Transferencia,completada
+2023-08-08,C00409,Auriculares,3,556,Argentina,PayPal,completada
+2023-08-28,C00359,Teclado,1,1374,Chile,PayPal,completada
+2023-02-15,C00340,Smartphone,4,1412,España,Tarjeta Crédito,completada
+2023-02-04,C00389,Laptop,4,316,Colombia,Tarjeta Crédito,completada
+2023-09-10,C00065,Smartphone,3,510,Argentina,Transferencia,completada
+2023-03-23,C00478,Tablet,1,505,Chile,PayPal,completada
+2023-09-13,C00177,Auriculares,4,1433,Colombia,Tarjeta Crédito,completada
+2023-07-16,C00003,Smartphone,2,1141,México,Transferencia,completada
+2023-10-30,C00429,Laptop,3,1056,Colombia,PayPal,fallida
+2023-01-10,C00142,Teclado,4,912,España,PayPal,fallida
+2023-11-08,C00376,Smartphone,2,1485,Colombia,Transferencia,completada
+2023-10-13,C00158,Cámara,4,540,Chile,Transferencia,completada
+2023-08-30,C00498,Teclado,2,1122,Chile,Tarjeta Crédito,completada
+2023-09-08,C00324,Laptop,3,613,Colombia,PayPal,cancelada
+2023-12-31,C00146,Tablet,4,1175,Chile,PayPal,completada
+2023-01-05,C00446,Auriculares,4,265,México,PayPal,fallida
+2023-04-29,C00293,Smartphone,1,608,Colombia,Transferencia,completada
+2023-10-16,C00153,Laptop,3,208,México,Tarjeta Crédito,fallida
+2023-03-06,C00432,Teclado,2,538,México,PayPal,cancelada
+2023-05-26,C00193,Cámara,4,735,Argentina,Transferencia,cancelada
+2023-08-12,C00437,Laptop,4,1315,Colombia,PayPal,completada
+2023-08-27,C00494,Monitor,2,843,Chile,Tarjeta Crédito,completada
+2023-06-26,C00463,Mouse,3,54,México,PayPal,completada
+2023-09-24,C00073,Cámara,1,410,Argentina,Tarjeta Crédito,completada
+2023-12-07,C00399,Teclado,1,508,Colombia,Tarjeta Crédito,completada
+2023-10-09,C00305,Tablet,4,297,Colombia,PayPal,completada
+2023-03-04,C00377,Auriculares,2,995,España,PayPal,completada
+2023-08-05,C00344,Teclado,4,471,España,Tarjeta Crédito,completada
+2023-12-08,C00452,Mouse,2,64,México,Transferencia,completada
+2023-11-11,C00140,Tablet,1,785,España,Tarjeta Crédito,completada
+2023-10-10,C00187,Smartphone,3,1195,México,PayPal,fallida
+2023-06-26,C00293,Laptop,2,326,Chile,PayPal,completada
+2023-04-08,C00061,Monitor,1,502,México,Transferencia,completada
+2023-04-15,C00485,Cámara,4,1463,España,Tarjeta Crédito,completada
+2023-04-09,C00427,Cámara,2,1367,Chile,Tarjeta Crédito,cancelada
+2023-11-07,C00380,Laptop,3,647,España,Tarjeta Crédito,completada
+2023-01-06,C00198,Monitor,4,495,México,PayPal,completada
+2023-07-16,C00295,Laptop,4,259,Argentina,Tarjeta Crédito,completada
+2023-12-17,C00440,Smartphone,1,763,Colombia,Transferencia,completada
+2023-05-13,C00319,Mouse,2,351,España,PayPal,completada
+2023-12-24,C00302,Tablet,4,1296,México,PayPal,fallida
+2023-09-16,C00344,Teclado,3,52,Chile,Tarjeta Crédito,fallida
+2023-01-23,C00011,Cámara,2,1039,España,Transferencia,completada
+2023-02-22,C00062,Smartphone,3,1166,España,PayPal,completada
+2023-06-14,C00333,Tablet,4,569,Colombia,PayPal,completada
+2023-07-21,C00226,Smartphone,3,542,México,Tarjeta Crédito,completada
+2023-03-24,C00153,Monitor,1,1308,Argentina,Tarjeta Crédito,completada
+2023-05-25,C00199,Cámara,3,669,Chile,Transferencia,completada
+2023-03-26,C00052,Teclado,2,1234,México,Tarjeta Crédito,fallida
+2023-03-19,C00260,Laptop,3,380,Chile,Transferencia,fallida
+2023-01-01,C00059,Laptop,3,382,España,PayPal,completada
+2023-02-20,C00072,Tablet,1,99,Colombia,Transferencia,completada
+2023-06-22,C00148,Teclado,3,912,Colombia,Transferencia,completada
+2023-07-24,C00349,Mouse,3,321,Argentina,Transferencia,completada
+2023-09-17,C00063,Auriculares,4,629,Colombia,PayPal,completada
+2023-10-15,C00310,Monitor,4,1325,España,Tarjeta Crédito,completada
+2023-02-03,C00373,Tablet,2,609,Argentina,PayPal,cancelada
+2023-12-14,C00243,Auriculares,4,745,México,Tarjeta Crédito,completada
+2023-04-05,C00493,Smartphone,4,1163,Colombia,Transferencia,completada
+2023-03-13,C00366,Monitor,4,495,Argentina,Transferencia,completada
+2023-02-08,C00330,Smartphone,4,1066,España,Transferencia,completada
+2023-06-03,C00107,Mouse,1,1405,Chile,Transferencia,completada
+2023-09-07,C00226,Teclado,4,1212,Chile,Transferencia,completada
+2023-06-11,C00313,Cámara,1,406,España,Tarjeta Crédito,completada
+2023-04-28,C00218,Monitor,1,323,España,Tarjeta Crédito,completada
+2023-09-16,C00425,Auriculares,4,1092,Chile,Transferencia,completada
+2023-11-02,C00241,Mouse,3,360,Argentina,PayPal,fallida
+2023-09-25,C00259,Cámara,1,919,Chile,PayPal,completada
+2023-02-23,C00376,Laptop,3,935,España,Transferencia,completada
+2023-08-24,C00262,Auriculares,3,203,Colombia,Tarjeta Crédito,completada
+2023-08-10,C00005,Tablet,4,1463,México,PayPal,completada
+2023-09-08,C00261,Laptop,2,1333,Colombia,PayPal,completada
+2023-11-09,C00054,Mouse,4,669,Colombia,PayPal,fallida
+2023-04-22,C00047,Laptop,2,932,España,Transferencia,cancelada
+2023-09-12,C00215,Tablet,2,846,Chile,PayPal,completada
+2023-10-30,C00177,Monitor,4,174,Argentina,PayPal,completada
+2023-07-26,C00009,Laptop,4,1427,Colombia,PayPal,completada
+2023-08-17,C00099,Teclado,2,1346,Chile,PayPal,completada
+2023-12-07,C00020,Auriculares,4,668,Argentina,Tarjeta Crédito,completada
+2023-03-07,C00378,Cámara,2,294,Colombia,Transferencia,completada
+2023-03-16,C00241,Laptop,3,897,Argentina,Transferencia,completada
+2023-04-13,C00061,Auriculares,4,499,Chile,Tarjeta Crédito,completada
+2023-07-11,C00379,Smartphone,3,979,México,Tarjeta Crédito,completada
+2023-09-09,C00490,Auriculares,1,1320,Chile,Transferencia,fallida
+2023-08-14,C00419,Cámara,3,569,España,PayPal,completada
+2023-10-21,C00178,Auriculares,3,1214,Argentina,PayPal,completada
+2023-11-02,C00338,Tablet,2,411,México,Transferencia,completada
+2023-04-08,C00062,Mouse,3,57,Argentina,PayPal,completada
+2023-12-04,C00145,Cámara,4,527,Argentina,Tarjeta Crédito,completada
+2023-10-13,C00216,Mouse,2,1425,Colombia,PayPal,completada
+2023-12-01,C00003,Monitor,1,544,España,PayPal,cancelada
+2023-12-13,C00160,Mouse,4,882,Argentina,PayPal,completada
+2023-11-04,C00227,Smartphone,1,1112,Chile,Transferencia,completada
+2023-09-06,C00486,Tablet,3,642,Chile,Tarjeta Crédito,completada
+2023-06-15,C00269,Monitor,4,236,Colombia,PayPal,completada
+2023-12-01,C00120,Auriculares,4,803,España,Transferencia,completada
+2023-01-30,C00381,Cámara,1,142,España,PayPal,fallida
+2023-09-04,C00495,Smartphone,4,135,Chile,Tarjeta Crédito,completada
+2023-04-16,C00089,Tablet,4,1117,México,PayPal,completada
+2023-02-20,C00329,Monitor,4,186,Colombia,Tarjeta Crédito,completada
+2023-03-22,C00068,Monitor,3,470,Colombia,PayPal,completada
+2023-05-13,C00398,Smartphone,1,123,Chile,Tarjeta Crédito,cancelada
+2023-10-12,C00357,Teclado,4,1229,Chile,PayPal,fallida
+2023-05-18,C00098,Auriculares,2,1328,México,Tarjeta Crédito,completada
+2023-07-03,C00267,Smartphone,2,220,México,PayPal,completada
+2023-11-26,C00105,Monitor,2,219,España,PayPal,completada
+2023-09-30,C00440,Laptop,2,921,Colombia,Transferencia,completada
+2023-12-06,C00323,Tablet,3,371,Colombia,Transferencia,cancelada
+2023-03-10,C00123,Smartphone,4,505,Chile,Tarjeta Crédito,completada
+2023-02-03,C00476,Teclado,1,993,España,PayPal,completada
+2023-09-19,C00029,Monitor,4,839,Colombia,Tarjeta Crédito,completada
+2023-02-22,C00137,Auriculares,3,662,España,Transferencia,cancelada
+2023-07-24,C00195,Mouse,2,1228,España,Tarjeta Crédito,completada
+2023-05-06,C00409,Monitor,3,938,Chile,Tarjeta Crédito,completada
+2023-08-23,C00226,Auriculares,4,398,España,Transferencia,completada
+2023-02-12,C00332,Smartphone,1,1246,México,PayPal,cancelada
+2023-08-28,C00170,Auriculares,3,59,México,Tarjeta Crédito,completada
+2023-04-21,C00009,Cámara,1,789,Argentina,Transferencia,completada
+2023-09-06,C00463,Cámara,3,1338,Chile,PayPal,completada
+2023-05-31,C00040,Cámara,1,1320,Argentina,Transferencia,completada
+2023-07-02,C00025,Teclado,1,716,México,Tarjeta Crédito,completada
+2023-12-02,C00261,Teclado,2,595,Argentina,PayPal,fallida
+2023-04-05,C00395,Laptop,1,178,Chile,PayPal,completada
+2023-01-08,C00443,Teclado,2,650,Chile,Transferencia,completada
+2023-12-26,C00226,Mouse,4,654,España,Transferencia,completada
+2023-07-03,C00472,Smartphone,4,376,Colombia,Transferencia,completada
+2023-10-08,C00124,Monitor,2,1029,España,PayPal,cancelada
+2023-07-14,C00463,Monitor,2,453,Chile,PayPal,completada
+2023-12-18,C00038,Laptop,3,678,México,Tarjeta Crédito,completada
+2023-07-14,C00328,Teclado,3,1432,México,PayPal,completada
+2023-06-04,C00251,Mouse,3,767,España,Tarjeta Crédito,completada
+2023-04-03,C00389,Auriculares,4,1090,Chile,Transferencia,completada
+2023-06-09,C00176,Laptop,3,323,México,Transferencia,completada
+2023-03-02,C00090,Mouse,1,734,Chile,PayPal,completada
+2023-05-02,C00402,Auriculares,1,165,México,Transferencia,completada
+2023-02-20,C00454,Mouse,3,910,Chile,Transferencia,completada
+2023-10-04,C00037,Auriculares,1,742,Argentina,PayPal,completada
+2023-01-05,C00316,Tablet,4,1164,Chile,Tarjeta Crédito,fallida
+2023-04-02,C00176,Mouse,1,1155,Chile,PayPal,completada
+2023-06-19,C00461,Monitor,4,373,España,Tarjeta Crédito,completada
+2023-11-13,C00284,Cámara,2,1010,Argentina,PayPal,completada
+2023-01-22,C00453,Teclado,2,163,Colombia,PayPal,completada
+2023-11-22,C00461,Auriculares,2,1131,España,Transferencia,completada
+2023-01-01,C00081,Tablet,2,203,Colombia,PayPal,completada
+2023-05-13,C00114,Mouse,1,1477,México,PayPal,completada
+2023-08-21,C00040,Monitor,3,1339,Colombia,Tarjeta Crédito,fallida
+2023-01-12,C00301,Cámara,1,364,Chile,Transferencia,completada
+2023-12-12,C00224,Auriculares,4,1114,Colombia,Tarjeta Crédito,completada
+2023-02-15,C00318,Mouse,1,154,España,Tarjeta Crédito,completada
+2023-02-03,C00349,Mouse,1,1266,España,Transferencia,completada
+2023-03-19,C00115,Auriculares,4,1474,Colombia,Transferencia,completada
+2023-08-06,C00186,Laptop,2,1351,España,Transferencia,completada
+2023-10-28,C00323,Laptop,2,403,España,PayPal,completada
+2023-03-14,C00056,Monitor,2,1065,Colombia,Transferencia,fallida
+2023-10-09,C00040,Cámara,3,782,Argentina,Transferencia,completada
+2023-09-06,C00354,Auriculares,4,758,Argentina,Transferencia,completada
+2023-02-16,C00040,Monitor,4,1329,México,Tarjeta Crédito,fallida
+2023-05-01,C00347,Monitor,1,700,España,Tarjeta Crédito,completada
+2023-08-02,C00461,Smartphone,3,873,Colombia,PayPal,completada
+2023-08-27,C00237,Mouse,2,996,España,Tarjeta Crédito,fallida
+2023-02-25,C00289,Teclado,3,710,Chile,PayPal,completada
+2023-12-16,C00262,Mouse,4,148,España,Tarjeta Crédito,fallida
+2023-04-17,C00216,Laptop,4,637,España,Transferencia,completada
+2023-11-15,C00147,Cámara,1,331,Argentina,Tarjeta Crédito,completada
+2023-02-17,C00336,Mouse,1,452,Colombia,PayPal,cancelada
+2023-03-02,C00168,Auriculares,4,1182,España,Tarjeta Crédito,completada
+2023-12-03,C00092,Monitor,2,749,Argentina,Transferencia,completada
+2023-01-26,C00353,Auriculares,2,248,México,PayPal,completada
+2023-10-19,C00059,Smartphone,3,1376,Argentina,Transferencia,fallida
+2023-09-14,C00059,Cámara,4,376,Argentina,Transferencia,cancelada
+2023-01-08,C00304,Monitor,4,203,Argentina,PayPal,completada
+2023-04-23,C00169,Auriculares,2,601,España,Transferencia,completada
+2023-12-21,C00269,Laptop,2,454,España,Transferencia,cancelada
+2023-09-10,C00363,Teclado,4,511,México,Tarjeta Crédito,completada
+2023-06-29,C00045,Smartphone,1,181,Chile,Transferencia,completada
+2023-07-26,C00345,Cámara,4,840,Chile,Transferencia,completada
+2023-10-30,C00181,Smartphone,4,923,Chile,Transferencia,completada
+2023-05-07,C00170,Laptop,2,133,México,Transferencia,completada
+2023-02-25,C00356,Cámara,2,1472,Chile,PayPal,completada
+2023-08-02,C00191,Smartphone,1,803,Chile,Tarjeta Crédito,completada
+2023-01-14,C00155,Tablet,1,677,Argentina,Transferencia,cancelada
+2023-01-28,C00422,Laptop,3,1182,España,Transferencia,completada
+2023-03-19,C00188,Laptop,4,270,España,PayPal,completada
+2023-08-04,C00007,Laptop,2,602,Argentina,Transferencia,completada
+2023-12-31,C00133,Tablet,1,1441,Argentina,PayPal,completada
+2023-06-03,C00235,Tablet,3,1220,Argentina,Tarjeta Crédito,completada
+2023-01-14,C00045,Auriculares,3,161,España,Tarjeta Crédito,completada
+2023-07-06,C00314,Monitor,2,664,Chile,Transferencia,completada
+2023-11-08,C00249,Teclado,2,973,Argentina,Transferencia,fallida
+2023-01-07,C00499,Smartphone,3,524,México,Transferencia,completada
+2023-01-03,C00031,Auriculares,1,885,Argentina,PayPal,completada
+2023-04-21,C00023,Smartphone,3,320,Colombia,Transferencia,completada
+2023-08-26,C00426,Teclado,4,470,Argentina,Transferencia,fallida
+2023-12-29,C00394,Monitor,4,756,España,Tarjeta Crédito,completada
+2023-08-27,C00160,Tablet,2,1440,Argentina,Transferencia,completada
+2023-10-01,C00363,Monitor,1,1353,Colombia,Tarjeta Crédito,completada
+2023-10-21,C00437,Tablet,1,1356,México,Transferencia,completada
+2023-08-15,C00158,Teclado,4,89,Chile,Tarjeta Crédito,completada
+2023-01-15,C00039,Monitor,3,238,Argentina,Transferencia,completada
+2023-07-11,C00415,Auriculares,2,1237,Colombia,Tarjeta Crédito,cancelada
+2023-04-29,C00082,Cámara,3,1043,Colombia,PayPal,fallida
+2023-01-28,C00356,Auriculares,3,585,México,Tarjeta Crédito,completada
+2023-07-21,C00258,Smartphone,3,1077,España,Tarjeta Crédito,cancelada
+2023-02-08,C00206,Auriculares,1,339,Argentina,Tarjeta Crédito,completada
+2023-09-30,C00077,Teclado,4,482,Colombia,Transferencia,completada
+2023-08-19,C00477,Laptop,1,520,México,Transferencia,completada
+2023-03-27,C00012,Smartphone,4,1254,Chile,Transferencia,completada
+2023-05-06,C00295,Monitor,2,1321,Colombia,PayPal,cancelada
+2023-10-27,C00450,Smartphone,2,677,México,PayPal,completada
+2023-01-25,C00224,Cámara,3,328,España,Tarjeta Crédito,completada
+2023-05-25,C00013,Tablet,4,926,España,PayPal,completada
+2023-01-13,C00046,Monitor,4,630,Colombia,Tarjeta Crédito,completada
+2023-07-31,C00155,Mouse,4,912,Colombia,Tarjeta Crédito,completada
+2023-01-25,C00113,Smartphone,3,303,Argentina,Tarjeta Crédito,completada
+2023-03-09,C00233,Monitor,3,230,México,PayPal,completada
+2023-03-08,C00017,Monitor,2,730,Colombia,Transferencia,cancelada
+2023-08-21,C00360,Monitor,1,874,Argentina,PayPal,cancelada
+2023-04-19,C00223,Tablet,4,749,Argentina,Tarjeta Crédito,completada
+2023-05-26,C00354,Mouse,4,615,Colombia,Tarjeta Crédito,cancelada
+2023-04-21,C00188,Teclado,1,1399,España,PayPal,completada
+2023-08-16,C00448,Auriculares,4,1430,México,Tarjeta Crédito,completada
+2023-04-21,C00344,Monitor,3,729,México,Tarjeta Crédito,completada
+2023-02-03,C00365,Laptop,3,440,España,PayPal,completada
+2023-04-21,C00163,Teclado,4,1158,Colombia,PayPal,completada
+2023-09-21,C00496,Cámara,3,1390,México,PayPal,completada
+2023-08-24,C00326,Tablet,3,261,Colombia,Tarjeta Crédito,completada
+2023-03-24,C00467,Smartphone,4,433,Colombia,Tarjeta Crédito,completada
+2023-02-11,C00414,Tablet,2,391,Argentina,Transferencia,completada
+2023-04-11,C00455,Smartphone,1,893,España,Transferencia,completada
+2023-01-06,C00074,Tablet,3,1111,Colombia,PayPal,completada
+2023-06-29,C00233,Smartphone,2,469,Chile,Transferencia,completada
+2023-10-09,C00224,Monitor,3,800,España,Tarjeta Crédito,completada
+2023-11-16,C00482,Auriculares,3,1242,México,Transferencia,completada
+2023-08-14,C00319,Smartphone,1,1416,Argentina,Tarjeta Crédito,completada
+2023-11-11,C00412,Mouse,3,355,México,PayPal,cancelada
+2023-12-31,C00060,Smartphone,1,751,México,PayPal,completada
+2023-08-17,C00335,Laptop,1,918,España,Tarjeta Crédito,completada
+2023-10-16,C00222,Smartphone,1,586,México,Transferencia,completada
+2023-05-30,C00037,Laptop,2,1185,Colombia,PayPal,cancelada
+2023-10-04,C00477,Cámara,4,1484,México,PayPal,completada
+2023-07-17,C00278,Monitor,2,255,Argentina,Transferencia,completada
+2023-03-11,C00196,Laptop,4,1258,Argentina,Transferencia,fallida
+2023-04-22,C00404,Auriculares,4,1455,Chile,Tarjeta Crédito,completada
+2023-01-04,C00352,Teclado,1,545,Argentina,Transferencia,completada
+2023-12-16,C00484,Monitor,3,1452,México,Transferencia,completada
+2023-11-27,C00242,Laptop,1,1120,Argentina,Transferencia,completada
+2023-11-14,C00324,Monitor,3,553,España,Tarjeta Crédito,completada
+2023-12-16,C00219,Mouse,4,1095,Argentina,Tarjeta Crédito,completada
+2023-04-05,C00192,Monitor,1,262,Colombia,PayPal,completada
+2023-06-01,C00017,Monitor,3,359,España,Tarjeta Crédito,completada
+2023-11-07,C00012,Cámara,2,710,Chile,PayPal,completada
+2023-05-17,C00406,Auriculares,3,802,Colombia,Transferencia,completada
+2023-09-04,C00401,Tablet,1,321,México,PayPal,completada
+2023-08-31,C00394,Tablet,2,987,México,PayPal,cancelada
+2023-01-31,C00374,Laptop,3,1275,México,Transferencia,completada
+2023-02-09,C00193,Monitor,3,81,Colombia,PayPal,cancelada
+2023-08-17,C00022,Laptop,3,492,Colombia,Tarjeta Crédito,completada
+2023-02-05,C00474,Cámara,3,211,Colombia,Tarjeta Crédito,completada
+2023-08-11,C00120,Cámara,3,816,España,Tarjeta Crédito,completada
+2023-01-06,C00210,Smartphone,2,303,España,Tarjeta Crédito,completada
+2023-11-18,C00306,Mouse,4,570,México,PayPal,completada
+2023-08-08,C00270,Cámara,2,1026,Argentina,PayPal,completada
+2023-03-16,C00192,Smartphone,2,59,México,Transferencia,cancelada
+2023-01-04,C00175,Auriculares,2,775,Chile,PayPal,completada
+2023-12-01,C00285,Laptop,4,554,España,PayPal,completada
+2023-05-14,C00204,Teclado,1,834,Colombia,PayPal,completada
+2023-04-28,C00164,Auriculares,4,485,España,Transferencia,fallida
+2023-04-04,C00251,Cámara,2,1184,Colombia,Tarjeta Crédito,completada
+2023-03-03,C00227,Auriculares,3,202,Chile,PayPal,completada
+2023-07-13,C00436,Auriculares,3,966,Chile,Transferencia,completada
+2023-12-01,C00381,Mouse,2,918,España,Transferencia,completada
+2023-07-22,C00460,Mouse,3,1175,Colombia,Transferencia,completada
+2023-01-26,C00007,Mouse,2,802,Chile,Tarjeta Crédito,completada
+2023-06-22,C00029,Auriculares,3,1264,México,PayPal,completada
+2023-10-27,C00395,Cámara,4,612,México,Transferencia,completada
+2023-05-13,C00033,Teclado,1,1154,Colombia,Tarjeta Crédito,completada
+2023-11-22,C00134,Monitor,1,538,España,Transferencia,completada
+2023-04-28,C00367,Auriculares,4,944,Chile,Transferencia,cancelada
+2023-11-20,C00079,Smartphone,4,1161,España,Transferencia,completada
+2023-10-02,C00416,Cámara,2,1267,México,Transferencia,completada
+2023-07-31,C00435,Auriculares,2,153,Chile,Transferencia,completada
+2023-08-13,C00459,Teclado,2,1169,España,Tarjeta Crédito,completada
+2023-01-20,C00058,Monitor,3,1496,Argentina,PayPal,fallida
+2023-04-23,C00471,Mouse,2,1271,Colombia,PayPal,completada
+2023-05-20,C00026,Cámara,4,1074,Colombia,PayPal,completada
+2023-02-16,C00482,Tablet,1,1056,Argentina,PayPal,completada
+2023-01-01,C00430,Monitor,3,456,México,Tarjeta Crédito,cancelada
+2023-03-31,C00226,Smartphone,2,1451,Chile,Tarjeta Crédito,completada
+2023-05-22,C00285,Auriculares,3,216,Colombia,Tarjeta Crédito,completada
+2023-11-16,C00004,Teclado,3,558,Argentina,Transferencia,fallida
+2023-02-07,C00465,Tablet,2,362,Argentina,Transferencia,completada
+2023-10-20,C00099,Teclado,3,1491,México,Transferencia,completada
+2023-05-19,C00397,Tablet,1,812,México,PayPal,completada
+2023-12-22,C00489,Cámara,4,730,España,Transferencia,completada
+2023-11-29,C00039,Tablet,4,526,Colombia,PayPal,completada
